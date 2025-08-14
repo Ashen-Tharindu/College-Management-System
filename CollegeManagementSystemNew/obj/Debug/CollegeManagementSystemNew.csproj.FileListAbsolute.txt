@@ -1,0 +1,64 @@
+C:\Users\User\source\repos\CollegeManagementSystemNew\CollegeManagementSystemNew\bin\Debug\CollegeManagementSystemNew.exe.config
+C:\Users\User\source\repos\CollegeManagementSystemNew\CollegeManagementSystemNew\bin\Debug\CollegeManagementSystemNew.exe
+C:\Users\User\source\repos\CollegeManagementSystemNew\CollegeManagementSystemNew\bin\Debug\CollegeManagementSystemNew.pdb
+C:\Users\User\source\repos\CollegeManagementSystemNew\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\CollegeManagementSystemNew\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.csproj.SuggestedBindingRedirects.cache
+C:\Users\User\source\repos\CollegeManagementSystemNew\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.Frm_Loading.resources
+C:\Users\User\source\repos\CollegeManagementSystemNew\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.Properties.Resources.resources
+C:\Users\User\source\repos\CollegeManagementSystemNew\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.csproj.GenerateResource.cache
+C:\Users\User\source\repos\CollegeManagementSystemNew\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\CollegeManagementSystemNew\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.exe
+C:\Users\User\source\repos\CollegeManagementSystemNew\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.pdb
+C:\Users\User\source\repos\CollegeManagementSystemNew\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.Frm_Login.resources
+C:\Users\User\source\repos\CollegeManagementSystemNew\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.Frm_Main.resources
+C:\Users\User\source\repos\CollegeManagementSystemNew\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.Frm_Student.resources
+C:\Users\User\source\repos\CollegeManagementSystemNew\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.Frm_Dashboard.resources
+C:\Users\User\source\repos\CollegeManagementSystemNew\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.Frm_Department.resources
+C:\Users\User\source\repos\CollegeManagementSystemNew\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.Frm_Fees.resources
+C:\Users\User\source\repos\CollegeManagementSystemNew\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.Frm_Teachers.resources
+C:\Users\User\source\repos\CollegeManagementSystemNew\CollegeManagementSystemNew\bin\Debug\Guna.UI.dll
+C:\Users\User\source\repos\CollegeManagementSystemNew\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.csproj.CopyComplete
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystemNew\CollegeManagementSystemNew\bin\Debug\CollegeManagementSystemNew.exe.config
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystemNew\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.exe
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystemNew\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.pdb
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystemNew\CollegeManagementSystemNew\bin\Debug\CollegeManagementSystemNew.exe
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystemNew\CollegeManagementSystemNew\bin\Debug\CollegeManagementSystemNew.pdb
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystemNew\CollegeManagementSystemNew\bin\Debug\mscorlib.dll
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystemNew\CollegeManagementSystemNew\bin\Debug\normidna.nlp
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystemNew\CollegeManagementSystemNew\bin\Debug\normnfc.nlp
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystemNew\CollegeManagementSystemNew\bin\Debug\normnfd.nlp
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystemNew\CollegeManagementSystemNew\bin\Debug\normnfkc.nlp
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystemNew\CollegeManagementSystemNew\bin\Debug\normnfkd.nlp
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystemNew\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.csprojResolveAssemblyReference.cache
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystemNew\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.Frm_Dashboard.resources
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystemNew\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.Frm_Department.resources
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystemNew\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.Frm_Fees.resources
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystemNew\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.Frm_Loading.resources
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystemNew\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.Frm_Login.resources
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystemNew\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.Frm_Main.resources
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystemNew\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.Frm_Student.resources
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystemNew\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.Frm_Teachers.resources
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystemNew\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.Properties.Resources.resources
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystemNew\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.csproj.GenerateResource.Cache
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystem\CollegeManagementSystemNew\bin\Debug\CollegeManagementSystemNew.exe.config
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystem\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.exe
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystem\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.pdb
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystem\CollegeManagementSystemNew\bin\Debug\CollegeManagementSystemNew.exe
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystem\CollegeManagementSystemNew\bin\Debug\CollegeManagementSystemNew.pdb
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystem\CollegeManagementSystemNew\bin\Debug\mscorlib.dll
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystem\CollegeManagementSystemNew\bin\Debug\normidna.nlp
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystem\CollegeManagementSystemNew\bin\Debug\normnfc.nlp
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystem\CollegeManagementSystemNew\bin\Debug\normnfd.nlp
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystem\CollegeManagementSystemNew\bin\Debug\normnfkc.nlp
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystem\CollegeManagementSystemNew\bin\Debug\normnfkd.nlp
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystem\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.csprojResolveAssemblyReference.cache
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystem\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.Frm_Dashboard.resources
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystem\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.Frm_Department.resources
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystem\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.Frm_Fees.resources
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystem\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.Frm_Loading.resources
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystem\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.Frm_Login.resources
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystem\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.Frm_Main.resources
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystem\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.Frm_Student.resources
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystem\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.Frm_Teachers.resources
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystem\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.Properties.Resources.resources
+C:\Users\user\Documents\Visual Studio 2012\Projects\CollegeManagementSystemNew\CollegeManagementSystem\CollegeManagementSystemNew\obj\Debug\CollegeManagementSystemNew.csproj.GenerateResource.Cache
